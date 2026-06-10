@@ -1,0 +1,2 @@
+USR001|Admin|Sistema|0|admin|admin123|ADMIN
+USR002|fabian|ortega|12333445|User25|fabianpro|DOCENTE
